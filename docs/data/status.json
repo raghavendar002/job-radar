@@ -12,12 +12,6 @@
    "listed": 214,
    "matched": 7
   },
-  "greenhouse:brex": {
-   "company": "Brex",
-   "ok": true,
-   "listed": 283,
-   "matched": 8
-  },
   "greenhouse:robinhood": {
    "company": "Robinhood",
    "ok": true,
@@ -30,6 +24,12 @@
    "listed": 198,
    "matched": 0
   },
+  "greenhouse:brex": {
+   "company": "Brex",
+   "ok": true,
+   "listed": 283,
+   "matched": 8
+  },
   "greenhouse:datadog": {
    "company": "Datadog",
    "ok": true,
@@ -40,7 +40,7 @@
    "company": "Dropbox",
    "ok": true,
    "listed": 82,
-   "matched": 3
+   "matched": 0
   },
   "greenhouse:discord": {
    "company": "Discord",
@@ -54,23 +54,11 @@
    "listed": 152,
    "matched": 2
   },
-  "greenhouse:pinterest": {
-   "company": "Pinterest",
-   "ok": true,
-   "listed": 135,
-   "matched": 2
-  },
   "greenhouse:stripe": {
    "company": "Stripe",
    "ok": true,
-   "listed": 721,
+   "listed": 722,
    "matched": 19
-  },
-  "greenhouse:okta": {
-   "company": "Okta",
-   "ok": true,
-   "listed": 313,
-   "matched": 18
   },
   "greenhouse:mongodb": {
    "company": "MongoDB",
@@ -78,11 +66,11 @@
    "listed": 441,
    "matched": 25
   },
-  "greenhouse:reddit": {
-   "company": "Reddit",
+  "greenhouse:okta": {
+   "company": "Okta",
    "ok": true,
-   "listed": 170,
-   "matched": 5
+   "listed": 312,
+   "matched": 18
   },
   "greenhouse:instacart": {
    "company": "Instacart",
@@ -90,11 +78,34 @@
    "listed": 67,
    "matched": 0
   },
+  "greenhouse:pinterest": {
+   "company": "Pinterest",
+   "ok": true,
+   "listed": 135,
+   "matched": 2
+  },
+  "workday:nvidia": {
+   "company": "NVIDIA",
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSi"
+  },
   "greenhouse:lyft": {
    "company": "Lyft",
    "ok": true,
-   "listed": 154,
+   "listed": 153,
    "matched": 3
+  },
+  "greenhouse:reddit": {
+   "company": "Reddit",
+   "ok": true,
+   "listed": 170,
+   "matched": 5
+  },
+  "greenhouse:sofi": {
+   "company": "SoFi",
+   "ok": true,
+   "listed": 70,
+   "matched": 1
   },
   "greenhouse:n26": {
    "company": "N26",
@@ -108,18 +119,6 @@
    "listed": 18,
    "matched": 0
   },
-  "greenhouse:databricks": {
-   "company": "Databricks",
-   "ok": true,
-   "listed": 717,
-   "matched": 8
-  },
-  "greenhouse:sofi": {
-   "company": "SoFi",
-   "ok": true,
-   "listed": 70,
-   "matched": 1
-  },
   "greenhouse:chime": {
    "company": "Chime",
    "ok": true,
@@ -132,16 +131,11 @@
    "listed": 27,
    "matched": 0
   },
-  "workday:paypal": {
-   "company": "PayPal",
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-  },
-  "greenhouse:adyen": {
-   "company": "Adyen",
+  "greenhouse:databricks": {
+   "company": "Databricks",
    "ok": true,
-   "listed": 193,
-   "matched": 2
+   "listed": 716,
+   "matched": 8
   },
   "greenhouse:monzo": {
    "company": "Monzo",
@@ -154,6 +148,12 @@
    "ok": true,
    "listed": 202,
    "matched": 29
+  },
+  "greenhouse:adyen": {
+   "company": "Adyen",
+   "ok": true,
+   "listed": 193,
+   "matched": 2
   },
   "greenhouse:razorpaysoftwareprivatelimited": {
    "company": "Razorpay",
@@ -173,16 +173,16 @@
    "listed": 541,
    "matched": 0
   },
-  "greenhouse:intercom": {
-   "company": "Intercom",
-   "ok": true,
-   "listed": 168,
-   "matched": 0
-  },
   "greenhouse:inmobi": {
    "company": "InMobi",
    "ok": true,
    "listed": 55,
+   "matched": 0
+  },
+  "greenhouse:intercom": {
+   "company": "Intercom",
+   "ok": true,
+   "listed": 169,
    "matched": 0
   },
   "greenhouse:solarisbank": {
@@ -203,17 +203,17 @@
    "listed": 234,
    "matched": 5
   },
-  "greenhouse:sumup": {
-   "company": "SumUp",
-   "ok": true,
-   "listed": 311,
-   "matched": 11
-  },
   "greenhouse:contentful": {
    "company": "Contentful",
    "ok": true,
    "listed": 12,
    "matched": 0
+  },
+  "greenhouse:sumup": {
+   "company": "SumUp",
+   "ok": true,
+   "listed": 311,
+   "matched": 11
   },
   "greenhouse:bitpanda": {
    "company": "Bitpanda",
@@ -224,7 +224,7 @@
   "greenhouse:toast": {
    "company": "Toast",
    "ok": true,
-   "listed": 307,
+   "listed": 306,
    "matched": 11
   },
   "greenhouse:trivago": {
@@ -233,17 +233,17 @@
    "listed": 14,
    "matched": 2
   },
-  "greenhouse:tide": {
-   "company": "Tide",
-   "ok": true,
-   "listed": 81,
-   "matched": 0
-  },
   "greenhouse:doordashusa": {
    "company": "DoorDash",
    "ok": true,
    "listed": 395,
    "matched": 3
+  },
+  "greenhouse:tide": {
+   "company": "Tide",
+   "ok": true,
+   "listed": 81,
+   "matched": 0
   },
   "greenhouse:cockroachlabs": {
    "company": "Cockroach Labs",
@@ -269,28 +269,17 @@
    "listed": 28,
    "matched": 2
   },
-  "greenhouse:duolingo": {
-   "company": "Duolingo",
-   "ok": true,
-   "listed": 61,
-   "matched": 0
-  },
-  "greenhouse:celonis": {
-   "company": "Celonis",
-   "ok": true,
-   "listed": 249,
-   "matched": 9
-  },
-  "workday:mastercard": {
-   "company": "Mastercard",
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCaree"
-  },
   "greenhouse:asana": {
    "company": "Asana",
    "ok": true,
    "listed": 117,
    "matched": 2
+  },
+  "greenhouse:duolingo": {
+   "company": "Duolingo",
+   "ok": true,
+   "listed": 61,
+   "matched": 0
   },
   "lever:spotify": {
    "company": "Spotify",
@@ -304,17 +293,34 @@
    "listed": 15,
    "matched": 0
   },
+  "greenhouse:celonis": {
+   "company": "Celonis",
+   "ok": true,
+   "listed": 254,
+   "matched": 11
+  },
+  "lever:meesho": {
+   "company": "Meesho",
+   "ok": true,
+   "listed": 63,
+   "matched": 1
+  },
   "greenhouse:agoda": {
    "company": "Agoda",
    "ok": true,
    "listed": 294,
    "matched": 0
   },
-  "lever:zeta": {
-   "company": "Zeta",
+  "lever:mindtickle": {
+   "company": "Mindtickle",
    "ok": true,
-   "listed": 31,
+   "listed": 17,
    "matched": 0
+  },
+  "workday:paypal": {
+   "company": "PayPal",
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
   },
   "greenhouse:roblox": {
    "company": "Roblox",
@@ -328,22 +334,16 @@
    "listed": 12,
    "matched": 1
   },
-  "greenhouse:anthropic": {
-   "company": "Anthropic",
+  "lever:zeta": {
+   "company": "Zeta",
    "ok": true,
-   "listed": 738,
+   "listed": 31,
    "matched": 0
   },
-  "lever:paytm": {
-   "company": "Paytm",
+  "lever:fampay": {
+   "company": "FamPay",
    "ok": true,
-   "listed": 188,
-   "matched": 1
-  },
-  "lever:mindtickle": {
-   "company": "Mindtickle",
-   "ok": true,
-   "listed": 17,
+   "listed": 9,
    "matched": 0
   },
   "greenhouse:samsara": {
@@ -352,17 +352,11 @@
    "listed": 319,
    "matched": 1
   },
-  "lever:fampay": {
-   "company": "FamPay",
+  "lever:paytm": {
+   "company": "Paytm",
    "ok": true,
-   "listed": 9,
-   "matched": 0
-  },
-  "ashby:linear": {
-   "company": "Linear",
-   "ok": true,
-   "listed": 30,
-   "matched": 0
+   "listed": 187,
+   "matched": 1
   },
   "lever:palantir": {
    "company": "Palantir",
@@ -370,16 +364,16 @@
    "listed": 315,
    "matched": 13
   },
-  "greenhouse:coupang": {
-   "company": "Coupang",
+  "ashby:linear": {
+   "company": "Linear",
    "ok": true,
-   "listed": 667,
+   "listed": 30,
    "matched": 0
   },
-  "ashby:notion": {
-   "company": "Notion",
+  "greenhouse:anthropic": {
+   "company": "Anthropic",
    "ok": true,
-   "listed": 174,
+   "listed": 738,
    "matched": 0
   },
   "ashby:ramp": {
@@ -388,16 +382,10 @@
    "listed": 178,
    "matched": 0
   },
-  "ashby:wealthsimple": {
-   "company": "Wealthsimple",
+  "ashby:notion": {
+   "company": "Notion",
    "ok": true,
-   "listed": 26,
-   "matched": 0
-  },
-  "lever:outreach": {
-   "company": "Outreach",
-   "ok": true,
-   "listed": 14,
+   "listed": 174,
    "matched": 0
   },
   "ashby:plaid": {
@@ -406,10 +394,11 @@
    "listed": 126,
    "matched": 0
   },
-  "workday:nvidia": {
-   "company": "NVIDIA",
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSi"
+  "ashby:wealthsimple": {
+   "company": "Wealthsimple",
+   "ok": true,
+   "listed": 26,
+   "matched": 0
   },
   "ashby:sentry": {
    "company": "Sentry",
@@ -434,6 +423,12 @@
    "listed": 31,
    "matched": 0
   },
+  "greenhouse:coupang": {
+   "company": "Coupang",
+   "ok": true,
+   "listed": 666,
+   "matched": 0
+  },
   "ashby:docker": {
    "company": "Docker",
    "ok": true,
@@ -446,16 +441,28 @@
    "listed": 14,
    "matched": 0
   },
+  "lever:outreach": {
+   "company": "Outreach",
+   "ok": true,
+   "listed": 14,
+   "matched": 0
+  },
   "ashby:perplexity": {
    "company": "Perplexity",
    "ok": true,
    "listed": 153,
    "matched": 0
   },
+  "ashby:ledger": {
+   "company": "Ledger",
+   "ok": true,
+   "listed": 13,
+   "matched": 1
+  },
   "ashby:clickhouse": {
    "company": "ClickHouse",
    "ok": true,
-   "listed": 228,
+   "listed": 229,
    "matched": 14
   },
   "ashby:n8n": {
@@ -464,28 +471,33 @@
    "listed": 75,
    "matched": 0
   },
-  "ashby:alan": {
-   "company": "Alan",
-   "ok": true,
-   "listed": 118,
-   "matched": 1
-  },
-  "ashby:ledger": {
-   "company": "Ledger",
-   "ok": true,
-   "listed": 13,
-   "matched": 1
-  },
   "ashby:doctolib": {
    "company": "Doctolib",
    "ok": true,
    "listed": 116,
    "matched": 6
   },
+  "ashby:alan": {
+   "company": "Alan",
+   "ok": true,
+   "listed": 118,
+   "matched": 1
+  },
   "ashby:pennylane": {
    "company": "Pennylane",
    "ok": true,
    "listed": 200,
+   "matched": 0
+  },
+  "workday:mastercard": {
+   "company": "Mastercard",
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCaree"
+  },
+  "smartrecruiters:Swiggy": {
+   "company": "Swiggy",
+   "ok": true,
+   "listed": 8,
    "matched": 0
   },
   "smartrecruiters:ServiceNow": {
@@ -494,17 +506,17 @@
    "listed": 1,
    "matched": 0
   },
-  "smartrecruiters:Swiggy": {
-   "company": "Swiggy",
-   "ok": true,
-   "listed": 8,
-   "matched": 0
-  },
   "ashby:openai": {
    "company": "OpenAI",
    "ok": true,
-   "listed": 878,
+   "listed": 877,
    "matched": 4
+  },
+  "lever:nium": {
+   "company": "Nium",
+   "ok": true,
+   "listed": 41,
+   "matched": 0
   },
   "smartrecruiters:Freshworks": {
    "company": "Freshworks",
@@ -517,23 +529,11 @@
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/job"
   },
-  "lever:nium": {
-   "company": "Nium",
-   "ok": true,
-   "listed": 41,
-   "matched": 0
-  },
   "smartrecruiters:DeliveryHero": {
    "company": "Delivery Hero",
    "ok": true,
    "listed": 123,
    "matched": 11
-  },
-  "lever:meesho": {
-   "company": "Meesho",
-   "ok": true,
-   "listed": 63,
-   "matched": 1
   },
   "smartrecruiters:Grab": {
    "company": "Grab",
@@ -547,11 +547,10 @@
    "listed": 139,
    "matched": 2
   },
-  "workday:capitalone": {
-   "company": "Capital One",
-   "ok": true,
-   "listed": 135,
-   "matched": 10
+  "workday:ms": {
+   "company": "Morgan Stanley",
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
   },
   "workday:workday": {
    "company": "Workday",
@@ -593,67 +592,65 @@
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs"
   },
-  "workday:lseg": {
-   "company": "LSEG",
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs"
+  "workday:capitalone": {
+   "company": "Capital One",
+   "ok": true,
+   "listed": 135,
+   "matched": 10
   },
   "workday:nasdaq": {
    "company": "Nasdaq",
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/j"
   },
-  "workday:ms": {
-   "company": "Morgan Stanley",
-   "ok": true,
-   "listed": 103,
-   "matched": 10
+  "workday:blackrock": {
+   "company": "BlackRock",
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Profes"
   },
   "workday:ing": {
    "company": "ING",
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs"
   },
-  "workday:statestreet": {
-   "company": "State Street",
+  "workday:lseg": {
+   "company": "LSEG",
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs"
   },
   "workday:fiserv": {
    "company": "Fiserv",
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/EXT/jobs"
+   "error": "WorkdayBlocked: Workday is rate-limiting this machine; skipped for this scan"
   },
-  "workday:blackrock": {
-   "company": "BlackRock",
-   "ok": true,
-   "listed": 78,
-   "matched": 2
+  "workday:equifax": {
+   "company": "Equifax",
+   "ok": false,
+   "error": "WorkdayBlocked: Workday is rate-limiting this machine; skipped for this scan"
+  },
+  "workday:statestreet": {
+   "company": "State Street",
+   "ok": false,
+   "error": "WorkdayBlocked: Workday is rate-limiting this machine; skipped for this scan"
   },
   "workday:broadridge": {
    "company": "Broadridge",
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/jobs"
+   "error": "WorkdayBlocked: Workday is rate-limiting this machine; skipped for this scan"
   },
   "workday:philips": {
    "company": "Philips",
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/job"
-  },
-  "workday:equifax": {
-   "company": "Equifax",
-   "ok": true,
-   "listed": 62,
-   "matched": 2
+   "error": "WorkdayBlocked: Workday is rate-limiting this machine; skipped for this scan"
   }
  },
  "linkedin": {
-  "found": 798,
+  "found": 710,
   "checked": 220,
   "closed": 0,
-  "kept": 115,
+  "kept": 110,
   "rechecked_old": 0,
-  "requests": 334,
+  "requests": 328,
   "blocked": false,
   "timed_out": false
  },
@@ -661,16 +658,16 @@
   "uk_register": 125959,
   "nl_register": 12994
  },
- "generated_at": "2026-12-27T13:48:47+00:00",
- "duration_s": 1089,
+ "generated_at": "2026-12-28T02:53:02+00:00",
+ "duration_s": 1332,
  "counts": {
-  "india": 112,
+  "india": 102,
   "abroad": 250
  },
  "new": {
-  "india": 4,
-  "abroad": 21
+  "india": 6,
+  "abroad": 4
  },
- "boards_ok": 91,
+ "boards_ok": 88,
  "boards_total": 111
 }
