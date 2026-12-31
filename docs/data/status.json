@@ -1,22 +1,22 @@
 {
  "sources": {
-  "greenhouse:brex": {
-   "company": "Brex",
-   "ok": true,
-   "listed": 283,
-   "matched": 8
-  },
   "greenhouse:twilio": {
    "company": "Twilio",
    "ok": true,
    "listed": 111,
    "matched": 7
   },
-  "greenhouse:coinbase": {
-   "company": "Coinbase",
+  "greenhouse:brex": {
+   "company": "Brex",
    "ok": true,
-   "listed": 211,
-   "matched": 7
+   "listed": 283,
+   "matched": 8
+  },
+  "greenhouse:robinhood": {
+   "company": "Robinhood",
+   "ok": true,
+   "listed": 217,
+   "matched": 18
   },
   "greenhouse:airbnb": {
    "company": "Airbnb",
@@ -24,11 +24,11 @@
    "listed": 197,
    "matched": 0
   },
-  "greenhouse:robinhood": {
-   "company": "Robinhood",
+  "greenhouse:coinbase": {
+   "company": "Coinbase",
    "ok": true,
-   "listed": 219,
-   "matched": 18
+   "listed": 211,
+   "matched": 7
   },
   "greenhouse:datadog": {
    "company": "Datadog",
@@ -54,41 +54,29 @@
    "listed": 152,
    "matched": 2
   },
-  "greenhouse:stripe": {
-   "company": "Stripe",
-   "ok": true,
-   "listed": 720,
-   "matched": 19
-  },
-  "greenhouse:okta": {
-   "company": "Okta",
-   "ok": true,
-   "listed": 309,
-   "matched": 18
-  },
   "greenhouse:pinterest": {
    "company": "Pinterest",
    "ok": true,
    "listed": 135,
    "matched": 2
   },
+  "greenhouse:stripe": {
+   "company": "Stripe",
+   "ok": true,
+   "listed": 718,
+   "matched": 19
+  },
+  "greenhouse:okta": {
+   "company": "Okta",
+   "ok": true,
+   "listed": 307,
+   "matched": 17
+  },
   "greenhouse:mongodb": {
    "company": "MongoDB",
    "ok": true,
-   "listed": 430,
+   "listed": 431,
    "matched": 26
-  },
-  "greenhouse:instacart": {
-   "company": "Instacart",
-   "ok": true,
-   "listed": 69,
-   "matched": 0
-  },
-  "greenhouse:lyft": {
-   "company": "Lyft",
-   "ok": true,
-   "listed": 155,
-   "matched": 1
   },
   "greenhouse:reddit": {
    "company": "Reddit",
@@ -96,16 +84,23 @@
    "listed": 167,
    "matched": 5
   },
+  "greenhouse:lyft": {
+   "company": "Lyft",
+   "ok": true,
+   "listed": 156,
+   "matched": 2
+  },
+  "greenhouse:instacart": {
+   "company": "Instacart",
+   "ok": true,
+   "listed": 69,
+   "matched": 0
+  },
   "greenhouse:n26": {
    "company": "N26",
    "ok": true,
    "listed": 16,
    "matched": 0
-  },
-  "workday:paypal": {
-   "company": "PayPal",
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
   },
   "greenhouse:wise": {
    "company": "Wise",
@@ -116,20 +111,20 @@
   "greenhouse:databricks": {
    "company": "Databricks",
    "ok": true,
-   "listed": 685,
+   "listed": 683,
    "matched": 8
-  },
-  "greenhouse:sofi": {
-   "company": "SoFi",
-   "ok": true,
-   "listed": 77,
-   "matched": 1
   },
   "greenhouse:gocardless": {
    "company": "GoCardless",
    "ok": true,
    "listed": 25,
    "matched": 0
+  },
+  "greenhouse:sofi": {
+   "company": "SoFi",
+   "ok": true,
+   "listed": 78,
+   "matched": 1
   },
   "greenhouse:chime": {
    "company": "Chime",
@@ -140,7 +135,7 @@
   "greenhouse:monzo": {
    "company": "Monzo",
    "ok": true,
-   "listed": 59,
+   "listed": 60,
    "matched": 4
   },
   "greenhouse:adyen": {
@@ -152,13 +147,13 @@
   "greenhouse:affirm": {
    "company": "Affirm",
    "ok": true,
-   "listed": 199,
+   "listed": 195,
    "matched": 29
   },
   "greenhouse:razorpaysoftwareprivatelimited": {
    "company": "Razorpay",
    "ok": true,
-   "listed": 21,
+   "listed": 18,
    "matched": 1
   },
   "greenhouse:groww": {
@@ -167,22 +162,16 @@
    "listed": 9,
    "matched": 0
   },
-  "greenhouse:intercom": {
-   "company": "Intercom",
-   "ok": true,
-   "listed": 187,
-   "matched": 0
-  },
   "greenhouse:inmobi": {
    "company": "InMobi",
    "ok": true,
    "listed": 55,
    "matched": 0
   },
-  "greenhouse:cloudflare": {
-   "company": "Cloudflare",
+  "greenhouse:intercom": {
+   "company": "Intercom",
    "ok": true,
-   "listed": 534,
+   "listed": 187,
    "matched": 0
   },
   "greenhouse:solarisbank": {
@@ -191,16 +180,16 @@
    "listed": 14,
    "matched": 0
   },
-  "greenhouse:sumup": {
-   "company": "SumUp",
+  "greenhouse:cloudflare": {
+   "company": "Cloudflare",
    "ok": true,
-   "listed": 309,
-   "matched": 11
+   "listed": 534,
+   "matched": 0
   },
   "greenhouse:rubrik": {
    "company": "Rubrik",
    "ok": true,
-   "listed": 233,
+   "listed": 235,
    "matched": 5
   },
   "greenhouse:raisin": {
@@ -215,21 +204,22 @@
    "listed": 12,
    "matched": 0
   },
+  "greenhouse:sumup": {
+   "company": "SumUp",
+   "ok": true,
+   "listed": 308,
+   "matched": 11
+  },
   "greenhouse:bitpanda": {
    "company": "Bitpanda",
    "ok": true,
    "listed": 19,
    "matched": 1
   },
-  "workday:nvidia": {
-   "company": "NVIDIA",
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSi"
-  },
   "greenhouse:toast": {
    "company": "Toast",
    "ok": true,
-   "listed": 298,
+   "listed": 289,
    "matched": 11
   },
   "greenhouse:trivago": {
@@ -241,14 +231,8 @@
   "greenhouse:tide": {
    "company": "Tide",
    "ok": true,
-   "listed": 77,
+   "listed": 76,
    "matched": 0
-  },
-  "greenhouse:doordashusa": {
-   "company": "DoorDash",
-   "ok": true,
-   "listed": 396,
-   "matched": 3
   },
   "greenhouse:cockroachlabs": {
    "company": "Cockroach Labs",
@@ -256,16 +240,22 @@
    "listed": 7,
    "matched": 0
   },
+  "greenhouse:doordashusa": {
+   "company": "DoorDash",
+   "ok": true,
+   "listed": 393,
+   "matched": 3
+  },
   "greenhouse:hellofresh": {
    "company": "HelloFresh",
    "ok": true,
-   "listed": 324,
+   "listed": 326,
    "matched": 3
   },
   "greenhouse:flix": {
    "company": "Flix",
    "ok": true,
-   "listed": 158,
+   "listed": 160,
    "matched": 2
   },
   "greenhouse:squarespace": {
@@ -286,16 +276,22 @@
    "listed": 61,
    "matched": 0
   },
-  "greenhouse:celonis": {
-   "company": "Celonis",
-   "ok": true,
-   "listed": 245,
-   "matched": 11
-  },
   "lever:spotify": {
    "company": "Spotify",
    "ok": true,
    "listed": 0,
+   "matched": 0
+  },
+  "greenhouse:celonis": {
+   "company": "Celonis",
+   "ok": true,
+   "listed": 238,
+   "matched": 7
+  },
+  "lever:cred": {
+   "company": "CRED",
+   "ok": true,
+   "listed": 12,
    "matched": 0
   },
   "greenhouse:agoda": {
@@ -304,27 +300,16 @@
    "listed": 286,
    "matched": 0
   },
-  "greenhouse:roblox": {
-   "company": "Roblox",
+  "lever:zeta": {
+   "company": "Zeta",
    "ok": true,
-   "listed": 253,
-   "matched": 7
+   "listed": 31,
+   "matched": 0
   },
   "lever:meesho": {
    "company": "Meesho",
    "ok": true,
    "listed": 61,
-   "matched": 1
-  },
-  "workday:mastercard": {
-   "company": "Mastercard",
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCaree"
-  },
-  "greenhouse:samsara": {
-   "company": "Samsara",
-   "ok": true,
-   "listed": 314,
    "matched": 1
   },
   "lever:mindtickle": {
@@ -333,23 +318,23 @@
    "listed": 16,
    "matched": 0
   },
-  "lever:nium": {
-   "company": "Nium",
+  "greenhouse:roblox": {
+   "company": "Roblox",
    "ok": true,
-   "listed": 40,
-   "matched": 0
+   "listed": 251,
+   "matched": 7
   },
-  "lever:cred": {
-   "company": "CRED",
+  "lever:wealthfront": {
+   "company": "Wealthfront",
    "ok": true,
-   "listed": 12,
-   "matched": 0
+   "listed": 13,
+   "matched": 1
   },
-  "greenhouse:anthropic": {
-   "company": "Anthropic",
+  "greenhouse:samsara": {
+   "company": "Samsara",
    "ok": true,
-   "listed": 735,
-   "matched": 0
+   "listed": 307,
+   "matched": 1
   },
   "lever:outreach": {
    "company": "Outreach",
@@ -357,23 +342,23 @@
    "listed": 14,
    "matched": 0
   },
-  "lever:palantir": {
-   "company": "Palantir",
+  "lever:fampay": {
+   "company": "FamPay",
    "ok": true,
-   "listed": 315,
-   "matched": 13
+   "listed": 9,
+   "matched": 0
+  },
+  "lever:nium": {
+   "company": "Nium",
+   "ok": true,
+   "listed": 40,
+   "matched": 0
   },
   "lever:paytm": {
    "company": "Paytm",
    "ok": true,
    "listed": 187,
    "matched": 1
-  },
-  "ashby:ramp": {
-   "company": "Ramp",
-   "ok": true,
-   "listed": 176,
-   "matched": 0
   },
   "ashby:linear": {
    "company": "Linear",
@@ -384,25 +369,19 @@
   "ashby:wealthsimple": {
    "company": "Wealthsimple",
    "ok": true,
-   "listed": 27,
+   "listed": 28,
    "matched": 1
   },
-  "greenhouse:coupang": {
-   "company": "Coupang",
+  "lever:palantir": {
+   "company": "Palantir",
    "ok": true,
-   "listed": 674,
-   "matched": 0
+   "listed": 315,
+   "matched": 13
   },
-  "lever:wealthfront": {
-   "company": "Wealthfront",
+  "greenhouse:anthropic": {
+   "company": "Anthropic",
    "ok": true,
-   "listed": 13,
-   "matched": 1
-  },
-  "ashby:plaid": {
-   "company": "Plaid",
-   "ok": true,
-   "listed": 123,
+   "listed": 735,
    "matched": 0
   },
   "ashby:modal": {
@@ -411,22 +390,22 @@
    "listed": 73,
    "matched": 0
   },
-  "ashby:sentry": {
-   "company": "Sentry",
+  "ashby:plaid": {
+   "company": "Plaid",
    "ok": true,
-   "listed": 32,
-   "matched": 1
+   "listed": 123,
+   "matched": 0
+  },
+  "ashby:ramp": {
+   "company": "Ramp",
+   "ok": true,
+   "listed": 175,
+   "matched": 0
   },
   "ashby:cursor": {
    "company": "Cursor",
    "ok": false,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"
-  },
-  "ashby:notion": {
-   "company": "Notion",
-   "ok": true,
-   "listed": 174,
-   "matched": 0
   },
   "ashby:docker": {
    "company": "Docker",
@@ -434,11 +413,11 @@
    "listed": 28,
    "matched": 0
   },
-  "lever:fampay": {
-   "company": "FamPay",
+  "ashby:sentry": {
+   "company": "Sentry",
    "ok": true,
-   "listed": 9,
-   "matched": 0
+   "listed": 32,
+   "matched": 1
   },
   "ashby:replit": {
    "company": "Replit",
@@ -452,16 +431,22 @@
    "listed": 14,
    "matched": 0
   },
-  "ashby:n8n": {
-   "company": "n8n",
+  "ashby:notion": {
+   "company": "Notion",
    "ok": true,
-   "listed": 80,
+   "listed": 174,
+   "matched": 0
+  },
+  "greenhouse:coupang": {
+   "company": "Coupang",
+   "ok": true,
+   "listed": 671,
    "matched": 0
   },
   "ashby:perplexity": {
    "company": "Perplexity",
    "ok": true,
-   "listed": 153,
+   "listed": 152,
    "matched": 0
   },
   "ashby:ledger": {
@@ -470,17 +455,16 @@
    "listed": 13,
    "matched": 1
   },
-  "ashby:clickhouse": {
-   "company": "ClickHouse",
+  "ashby:n8n": {
+   "company": "n8n",
    "ok": true,
-   "listed": 231,
-   "matched": 15
+   "listed": 80,
+   "matched": 0
   },
-  "ashby:doctolib": {
-   "company": "Doctolib",
-   "ok": true,
-   "listed": 117,
-   "matched": 6
+  "workday:nvidia": {
+   "company": "NVIDIA",
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSi"
   },
   "ashby:alan": {
    "company": "Alan",
@@ -488,16 +472,22 @@
    "listed": 121,
    "matched": 1
   },
+  "ashby:doctolib": {
+   "company": "Doctolib",
+   "ok": true,
+   "listed": 117,
+   "matched": 6
+  },
+  "ashby:clickhouse": {
+   "company": "ClickHouse",
+   "ok": true,
+   "listed": 229,
+   "matched": 15
+  },
   "ashby:pennylane": {
    "company": "Pennylane",
    "ok": true,
-   "listed": 199,
-   "matched": 0
-  },
-  "smartrecruiters:ServiceNow": {
-   "company": "ServiceNow",
-   "ok": true,
-   "listed": 1,
+   "listed": 198,
    "matched": 0
   },
   "smartrecruiters:Swiggy": {
@@ -506,10 +496,50 @@
    "listed": 6,
    "matched": 0
   },
+  "smartrecruiters:ServiceNow": {
+   "company": "ServiceNow",
+   "ok": true,
+   "listed": 1,
+   "matched": 0
+  },
+  "smartrecruiters:Freshworks": {
+   "company": "Freshworks",
+   "ok": true,
+   "listed": 71,
+   "matched": 0
+  },
+  "ashby:openai": {
+   "company": "OpenAI",
+   "ok": true,
+   "listed": 875,
+   "matched": 4
+  },
+  "smartrecruiters:DeliveryHero": {
+   "company": "Delivery Hero",
+   "ok": true,
+   "listed": 124,
+   "matched": 11
+  },
+  "workday:mastercard": {
+   "company": "Mastercard",
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCaree"
+  },
+  "smartrecruiters:Grab": {
+   "company": "Grab",
+   "ok": true,
+   "listed": 201,
+   "matched": 11
+  },
   "workday:adobe": {
    "company": "Adobe",
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/job"
+  },
+  "workday:salesforce": {
+   "company": "Salesforce",
+   "ok": false,
+   "error": "WorkdayBlocked: Workday is rate-limiting this machine; skipped for this scan"
   },
   "workday:capitalone": {
    "company": "Capital One",
@@ -606,49 +636,20 @@
    "ok": false,
    "error": "WorkdayBlocked: Workday is rate-limiting this machine; skipped for this scan"
   },
-  "workday:salesforce": {
-   "company": "Salesforce",
-   "ok": false,
-   "error": "WorkdayBlocked: Workday is rate-limiting this machine; skipped for this scan"
-  },
-  "smartrecruiters:Freshworks": {
-   "company": "Freshworks",
+  "workday:paypal": {
+   "company": "PayPal",
    "ok": true,
-   "listed": 71,
+   "listed": 117,
    "matched": 0
-  },
-  "lever:zeta": {
-   "company": "Zeta",
-   "ok": true,
-   "listed": 31,
-   "matched": 0
-  },
-  "ashby:openai": {
-   "company": "OpenAI",
-   "ok": true,
-   "listed": 875,
-   "matched": 4
-  },
-  "smartrecruiters:DeliveryHero": {
-   "company": "Delivery Hero",
-   "ok": true,
-   "listed": 124,
-   "matched": 11
-  },
-  "smartrecruiters:Grab": {
-   "company": "Grab",
-   "ok": true,
-   "listed": 201,
-   "matched": 11
   }
  },
  "linkedin": {
-  "found": 612,
-  "checked": 156,
+  "found": 504,
+  "checked": 89,
   "closed": 0,
-  "kept": 64,
+  "kept": 35,
   "rechecked_old": 0,
-  "requests": 257,
+  "requests": 183,
   "blocked": false,
   "timed_out": true
  },
@@ -656,16 +657,16 @@
   "uk_register": 125783,
   "nl_register": 12994
  },
- "generated_at": "2026-12-30T13:55:54+00:00",
- "duration_s": 1512,
+ "generated_at": "2026-12-31T02:55:48+00:00",
+ "duration_s": 1509,
  "counts": {
-  "india": 133,
+  "india": 95,
   "abroad": 250
  },
  "new": {
-  "india": 10,
-  "abroad": 5
+  "india": 8,
+  "abroad": 17
  },
- "boards_ok": 86,
+ "boards_ok": 87,
  "boards_total": 111
 }
